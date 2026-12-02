@@ -35,7 +35,7 @@ module axis_pow (
     // Ступень принимает данные, если свободна
     // или следующая ступень готова их забрать.
 
-    for(genvar i = 0; i < 4; i++) begin : gen_ready
+    for(genvar i = 0; i < 4; i++) begin
         assign ready[i] = ~tvalid_ff[i] | ready[i+1];
     end
     assign ready[4] = ~tvalid_ff[4] | m_tready_i;

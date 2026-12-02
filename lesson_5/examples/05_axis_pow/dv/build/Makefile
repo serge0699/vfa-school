@@ -28,6 +28,7 @@ COMP_OPTS += -L common_lib -L axis_lib
 
 # Добавление теста в компиляцию.
 COMP_OPTS += +define+AXIS_POW_TEST=$(TEST_NAME)
+
 # Добавление библиотек common и AXI-Stream в оптимизацию.
 SIM_OPTS += -voptargs="-L common_lib -L axis_lib"
 
